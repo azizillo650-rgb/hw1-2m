@@ -1,0 +1,108 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+.content{
+    display: flex;
+    flex-direction: column;
+    width: 900px;
+    height: auto;
+    border-radius: 20px;
+    box-shadow: 1px 1px 24px grey;
+    margin: 50px auto;
+    padding: 25px;
+}
+.header{
+    display: flex;
+    justify-content: space-between;
+
+}
+h1{
+    color: red;
+
+}
+.exit{
+    font-size: 35px;
+    color: red;
+}
+.cards{
+    display: flex;
+    height: auto;
+    width: 100%;
+    height: auto;
+    justify-content: space-between;
+    margin: 20px 0;
+}
+h2{
+    font-size: 24px;
+    color: white;
+    
+}
+.img-card{
+    width: 100%;
+    height: 196px;
+}
+.check{
+    align-self: flex-end;
+    width: 20px;
+    height: 20px;
+}
+.subtitle{
+    color: white;
+}
+.card{
+    display: flex;
+    flex-direction: column;
+    width: 30%;
+    border-radius: 20px;
+    background: #F8766B;   
+    padding: 10px;
+}
+.card2{
+    background: #EDD251;
+
+}
+.card3{
+    background: #9DC262;
+}
+.comments{
+    display: flex ;
+    width: 100%;
+    gap: 20px;
+}
+.col-6{
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    position: relative;
+}
+.banner{
+    width: 100%;
+    position: absolute;
+}
+.inp{
+    width: 100%;
+    height: 48px;
+    border-radius: 100px;
+    border: 1px solid grey;
+    padding: 10px;
+    margin: 10px 0;
+}
+.inp-big{
+    width: 100%;
+    height: 145px;
+     border-radius: 10px;
+    border: 1px solid grey;
+    padding: 10px;
+
+}
+.submit{
+    width: 114px;
+    height: 48px;
+    border-radius: 100px;
+    color: white;
+    background: #9DC162;
+    border: none;
+    margin: 10px 0;
+}
